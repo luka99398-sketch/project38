@@ -1,0 +1,32 @@
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#dashboard{
+    width: 450px;
+    margin-top: 40px;
+}
+.search input{
+height: 30px;
+border-radius: 20px;
+border: solid 2px gainsboro;
+width: 250px;
+}
+.search button{
+    height: 37px;
+    border-radius: 20px;
+    border: none;
+    background-color: hsl(223, 87%, 63%);
+    color: white;
+    width: 130px;
+    cursor: pointer;
+}
+h1{
+    color: hsl(0, 0%, 59%);
+}
+h1 span{
+    color: black;
+}
